@@ -99,7 +99,7 @@ Deep learning paper notes with hands-on code
 </tr>
 </table>
 
-> Auto-updated · 2026-11-28 07:01 UTC
+> Auto-updated · 2026-11-29 06:31 UTC
 <!-- PROJECTS:END -->
 
 ---
