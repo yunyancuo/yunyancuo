@@ -152,7 +152,7 @@ Deep learning paper notes with hands-on code
 *♪ Music on, ideas flow ♪*
 
 <!-- NETEASE_BGM:START -->
-<a href="https://music.163.com/#/song?id=2146946943"><img src="assets/bgm-cover.jpg" width="180" alt="Going 4 Gold cover"></a><br><br>🎵 <strong>Going 4 Gold</strong><br>🎼 Koda Kids、Black Prez<br><a href="https://music.163.com/#/song?id=2146946943">▶ Play on NetEase Music</a>
+<a href="https://music.163.com/#/song?id=1440570723"><img src="assets/bgm-cover.jpg" width="180" alt="Normal No More cover"></a><br><br>🎵 <strong>Normal No More</strong><br>🎼 TYSM<br><a href="https://music.163.com/#/song?id=1440570723">▶ Play on NetEase Music</a>
 <!-- NETEASE_BGM:END -->
 
 </div>
