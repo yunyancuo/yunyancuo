@@ -152,7 +152,7 @@ Deep learning paper notes with hands-on code
 *♪ Music on, ideas flow ♪*
 
 <!-- NETEASE_BGM:START -->
-<a href="https://music.163.com/#/song?id=306855"><img src="assets/bgm-cover.jpg" width="180" alt="蘇州河 (慕容雪 - Mandarin Version) cover"></a><br><br>🎵 <strong>蘇州河 (慕容雪 - Mandarin Version)</strong><br>🎼 薛凯琪<br><a href="https://music.163.com/#/song?id=306855">▶ Play on NetEase Music</a>
+<a href="https://music.163.com/#/song?id=3446578917"><img src="assets/bgm-cover.jpg" width="180" alt="2026 World Championship Theme cover"></a><br><br>🎵 <strong>2026 World Championship Theme</strong><br>🎼 英雄联盟、Pentakill<br><a href="https://music.163.com/#/song?id=3446578917">▶ Play on NetEase Music</a>
 <!-- NETEASE_BGM:END -->
 
 </div>
