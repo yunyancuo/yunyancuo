@@ -152,7 +152,7 @@ Deep learning paper notes with hands-on code
 *♪ Music on, ideas flow ♪*
 
 <!-- NETEASE_BGM:START -->
-<a href="https://music.163.com/#/song?id=150667"><img src="assets/bgm-cover.jpg" width="180" alt="流沙 cover"></a><br><br>🎵 <strong>流沙</strong><br>🎼 陶喆<br><a href="https://music.163.com/#/song?id=150667">▶ Play on NetEase Music</a>
+<a href="https://music.163.com/#/song?id=417859039"><img src="assets/bgm-cover.jpg" width="180" alt="Lost Control cover"></a><br><br>🎵 <strong>Lost Control</strong><br>🎼 Tyron Hapi、Bianca<br><a href="https://music.163.com/#/song?id=417859039">▶ Play on NetEase Music</a>
 <!-- NETEASE_BGM:END -->
 
 </div>
