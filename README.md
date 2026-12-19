@@ -152,7 +152,7 @@ Deep learning paper notes with hands-on code
 *♪ Music on, ideas flow ♪*
 
 <!-- NETEASE_BGM:START -->
-<a href="https://music.163.com/#/song?id=25648052"><img src="assets/bgm-cover.jpg" width="180" alt="错的人 cover"></a><br><br>🎵 <strong>错的人</strong><br>🎼 萧亚轩<br><a href="https://music.163.com/#/song?id=25648052">▶ Play on NetEase Music</a>
+<a href="https://music.163.com/#/song?id=2053969334"><img src="assets/bgm-cover.jpg" width="180" alt="爱情常识 cover"></a><br><br>🎵 <strong>爱情常识</strong><br>🎼 陈慧琳<br><a href="https://music.163.com/#/song?id=2053969334">▶ Play on NetEase Music</a>
 <!-- NETEASE_BGM:END -->
 
 </div>
