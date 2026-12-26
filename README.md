@@ -91,15 +91,15 @@ Deep learning paper notes with hands-on code
 </td>
 <td width="50%" valign="top">
 
-**📦 [campus-tls-fix](https://github.com/yunyancuo/campus-tls-fix)**  
-校园网 TLS/SNI 阻断本地修复工具：一键修复网易 UU 远程 (GameViewer) 连接超时与 QQ/微信聊天图片加载缓慢（腾讯 HTTPDNS 阻断），零依赖原生 .NET 实现，支持路由器/手机局域网共享与内网 DNS 动态继承。  
-`PowerShell`
+**📦 [hdu-matrix-analysis-review](https://github.com/yunyancuo/hdu-matrix-analysis-review)**  
+HDU 研究生工程矩阵论期末复习：史荣昌《矩阵分析（第3版）》全章精讲、历年真题精解与 Jupyter 互动可视化笔记册  
+`Jupyter Notebook`
 
 </td>
 </tr>
 </table>
 
-> Auto-updated · 2026-12-25 05:14 UTC
+> Auto-updated · 2026-12-26 05:12 UTC
 <!-- PROJECTS:END -->
 
 ---
