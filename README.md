@@ -152,7 +152,7 @@ HDU 研究生工程矩阵论期末复习：史荣昌《矩阵分析（第3版）
 *♪ Music on, ideas flow ♪*
 
 <!-- NETEASE_BGM:START -->
-<a href="https://music.163.com/#/song?id=227012"><img src="https://p4.music.126.net/TrVIdBKZ-WZZrZPbhnnz1w==/109951165073155396.jpg" width="180" alt="雪 cover"></a><br><br>🎵 <strong>雪</strong><br>🎼 杜婧荧、王艺翔<br><a href="https://music.163.com/#/song?id=227012">▶ Play on NetEase Music</a>
+<a href="https://music.163.com/#/song?id=227012"><img src="assets/bgm-cover.jpg" width="180" alt="雪 cover"></a><br><br>🎵 <strong>雪</strong><br>🎼 杜婧荧、王艺翔<br><a href="https://music.163.com/#/song?id=227012">▶ Play on NetEase Music</a>
 <!-- NETEASE_BGM:END -->
 
 </div>
