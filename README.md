@@ -91,15 +91,15 @@ Deep learning paper notes with hands-on code
 </td>
 <td width="50%" valign="top">
 
-**📦 [hdu-matrix-analysis-review](https://github.com/yunyancuo/hdu-matrix-analysis-review)**  
-HDU 研究生工程矩阵论期末复习：史荣昌《矩阵分析（第3版）》全章精讲、历年真题精解与 Jupyter 互动可视化笔记册  
-`Jupyter Notebook`
+**📦 [hdu-linear-systems-review](https://github.com/yunyancuo/hdu-linear-systems-review)**  
+HDU 研究生《线性系统基础理论》期末复习资料：周武能教材全章精讲、40页精华讲义、必考证明模板、历年真题精解与纯白打印版 PDF  
+`Code`
 
 </td>
 </tr>
 </table>
 
-> Auto-updated · 2026-12-28 05:30 UTC
+> Auto-updated · 2026-12-29 06:32 UTC
 <!-- PROJECTS:END -->
 
 ---
