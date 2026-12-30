@@ -91,15 +91,15 @@ Deep learning paper notes with hands-on code
 </td>
 <td width="50%" valign="top">
 
-**📦 [hdu-linear-systems-review](https://github.com/yunyancuo/hdu-linear-systems-review)**  
-HDU 研究生《线性系统基础理论》期末复习资料：周武能教材全章精讲、40页精华讲义、必考证明模板、历年真题精解与纯白打印版 PDF  
+**📦 [hdu-embedded-rtos-review](https://github.com/yunyancuo/hdu-embedded-rtos-review)**  
+HDU 嵌入式系统（uC/OS-II 实时操作系统）期末冲刺复习笔记：全章核心原理精讲、内核数据结构与源码剖析、高频题库精解及考前速查救命手册  
 `Code`
 
 </td>
 </tr>
 </table>
 
-> Auto-updated · 2026-12-29 06:32 UTC
+> Auto-updated · 2026-12-30 05:38 UTC
 <!-- PROJECTS:END -->
 
 ---
