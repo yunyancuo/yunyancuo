@@ -99,7 +99,7 @@ HDU 嵌入式系统（uC/OS-II 实时操作系统）期末冲刺复习笔记：�
 </tr>
 </table>
 
-> Auto-updated · 2026-12-31 05:39 UTC
+> Auto-updated · 2027-01-01 05:58 UTC
 <!-- PROJECTS:END -->
 
 ---
