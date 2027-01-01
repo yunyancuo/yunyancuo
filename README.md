@@ -152,7 +152,7 @@ HDU 嵌入式系统（uC/OS-II 实时操作系统）期末冲刺复习笔记：�
 *♪ Music on, ideas flow ♪*
 
 <!-- NETEASE_BGM:START -->
-<a href="https://music.163.com/#/song?id=3330620554"><img src="assets/bgm-cover.jpg" width="180" alt="琵琶曲 cover"></a><br><br>🎵 <strong>琵琶曲</strong><br>🎼 郑浩Z-Hao、冰洁<br><a href="https://music.163.com/#/song?id=3330620554">▶ Play on NetEase Music</a>
+<a href="https://music.163.com/#/song?id=4876202"><img src="assets/bgm-cover.jpg" width="180" alt="倒带 cover"></a><br><br>🎵 <strong>倒带</strong><br>🎼 蔡依林<br><a href="https://music.163.com/#/song?id=4876202">▶ Play on NetEase Music</a>
 <!-- NETEASE_BGM:END -->
 
 </div>
